@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="1881" android:viewportHeight="1881">
+    <!-- The selected 1254-square tile occupies the central 72dp of the 108dp layer. -->
+    <group android:translateX="313.5" android:translateY="313.5">
+        <path android:fillColor="#FBF3DC" android:pathData="M294,484 L448,315 L724,279 L771,349 C715,376 762,481 804,520 C890,601 978,680 978,811 C978,968 836,1087 653,1087 C507,1087 377,994 350,851 C333,761 358,711 365,625 C370,558 343,477 294,484Z" />
+        <path android:fillColor="#CE7D2A" android:pathData="M294,484 C263,506 185,501 183,439 C180,386 240,350 298,300 C370,237 441,201 562,213 C637,221 649,190 716,191 C785,191 864,236 845,296 C836,327 806,349 771,349 C712,334 641,348 560,383 C492,412 459,415 399,427 C354,436 319,461 294,484Z" />
+        <path android:fillColor="#FBA102" android:pathData="M639,530 C693,530 700,602 730,616 C755,629 839,612 858,666 C875,716 806,752 801,781 C796,813 840,889 800,917 C759,948 694,894 655,894 C621,894 577,963 525,935 C472,906 524,828 501,799 C481,775 411,761 432,695 C448,645 525,651 550,631 C572,614 579,530 639,530Z" />
+        <path android:fillColor="#FBF3DC" android:pathData="M709,626 C738,636 759,654 769,683 C776,704 745,717 737,695 C730,677 719,667 698,660 C677,653 687,618 709,626Z" />
+    </group>
+</vector>

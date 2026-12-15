@@ -1,0 +1,48 @@
+星布小厨 · 资料来源与许可
+
+【程序许可】仅限非商业使用
+Criiispy · 许可全文见 LICENSE，构建后附于文末
+
+【资料来源】
+木木攻略 · 菜谱、食材及配图
+https://mumu-petitplanet.com/zh-cn/cooking/
+https://mumu-petitplanet.com/zh-cn/cooking/ingredients/
+https://mumu-petitplanet.com/zh-cn/about/
+
+星布谷星笺 · 菜品品质、厨具、力气与用量
+https://xbgd.pid.im/cooking/
+https://github.com/jesongit/planet_wiki
+
+Starcove · 厨具图标与物品品质
+https://starcove.wiki/zh-cn/items/cooking-pot
+https://starcove.wiki/zh-cn/items/oven
+https://starcove.wiki/zh-cn/items/blender
+https://starcove.wiki/zh-cn/groups
+
+CozyGameData · 厨艺等级与配方条件
+https://github.com/devilr33f/CozyGameData
+
+Miracle Parade · 肉、蛋、奶的购买价格
+https://miracleparade.com/chs/guides/how-to-make-noodles
+
+Petit Planet Recipes Wiki · 花卉分类
+https://petitplanetrecipes.wiki/zh/flowers/
+
+Petit Planet 101 · 烹饪模式
+https://petitplanet101.com/zh-cn/guides/life-cooking-modes/
+
+《星布谷地》名称及美术素材归原权利人所有。
+
+【文字许可】CC BY-SA 4.0
+配花记录由《星布谷地》BWIKI 贡献者编写。
+木木攻略整理，星布小厨分类精简。
+https://wiki.biligame.com/xbgd/
+https://mumu-petitplanet.com/zh-cn/planting/breeding/
+https://creativecommons.org/licenses/by-sa/4.0/
+
+【字体许可】SIL OFL 1.1
+资源圆体 CN 0.990（Cyano Hao）
+内置子集已更名为 Petit Kitchen Round SC。
+https://github.com/CyanoHao/Resource-Han-Rounded/releases/tag/v0.990
+
+【字体许可原文】
