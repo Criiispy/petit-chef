@@ -1,4 +1,4 @@
-# 星布小厨 · Petit Chef
+# 星布小厨 · XBGChef
 
 在《星布谷地》的烹饪台选一道菜，**配方就浮在游戏里**。换一道菜，厨具、食材、用量和品质要求也跟着更新。
 
@@ -46,4 +46,6 @@
 - [Android](android/) 使用 Kotlin 和原生 View，通过 MediaProjection 读取用户授权的画面。
 - [Windows](src/) 使用 C# 和 WPF 绘制界面，由 [C++ 识别程序](native/)捕获游戏窗口，必要时调用系统中文 OCR 复核。
 
-[构建与测试](docs/BUILD.md) · [资料来源](data/README.md) · [非商业使用许可](LICENSE) · [反馈问题](https://github.com/Criiispy/petit-chef/issues) · [隐私与安全](SECURITY.md)
+[构建与测试](docs/BUILD.md) · [资料来源](data/README.md) · [非商业使用许可](LICENSE) · [反馈问题](https://github.com/Criiispy/XBGChef/issues) · [隐私与安全](SECURITY.md)
+
+*「星布谷」和「杏鲍菇」的拼音首字母恰好都是 XBG。*

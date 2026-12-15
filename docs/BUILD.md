@@ -1,4 +1,4 @@
-# 构建 Petit Chef
+# 构建 XBGChef
 
 本仓库提供 Android 和 Windows 客户端源码。两端使用同一个[离线示例生成器](../tools/prepare_demo.py)。你可以用它验证配方计算、界面和识别逻辑，无需下载游戏资源。
 

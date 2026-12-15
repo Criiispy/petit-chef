@@ -21,4 +21,4 @@
 资料复核于 {{REVIEW}}，游戏更新后请以游戏内为准。
 来源与许可见「设置 → 关于小厨」或 NOTICE.txt。
 
-Petit Chef · Criiispy · 仅限非商业使用。许可见 NOTICE.txt。
+XBGChef · Criiispy · 仅限非商业使用。许可见 NOTICE.txt。
