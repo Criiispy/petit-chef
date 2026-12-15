@@ -39,5 +39,6 @@ __pycache__/
 /android/app/src/main/res/drawable-nodpi/
 /preview/*
 !/preview/android-home.png
+!/preview/android-recipe.png
 !/preview/lens.png
 !/preview/prep.png
